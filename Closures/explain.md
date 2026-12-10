@@ -1,0 +1,3 @@
+def:- When innner function remebers the variable from its outer function its is called closure
+
+## Closure is a JavaScript feature where an inner function remembers variables from its outer lexical scope, even after the outer function has finished executing. I use closures to maintain private state and implement data encapsulation. For example, a counter function can maintain its count between multiple function calls without exposing the variable directly.
