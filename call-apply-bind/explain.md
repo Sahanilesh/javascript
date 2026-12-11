@@ -23,3 +23,14 @@
 3. Arguments are passed individually.
 4. We execute the returned function whenever needed.
 5. Subsequent call() or apply() cannot override its bound this.
+
+![Difference ](image.png)
+
+## 5. Real-world interview explanation
+You can say:
+
+"I use call(), apply(), and bind() when I need to explicitly control the this context of a function.
+- call() invokes a function immediately with a specified this value and individual arguments.
+- apply() does the same, but accepts arguments as an array.
+- bind() returns a new function with a fixed this value, which we can execute later.
+For example, if I have a common function that works with multiple user objects, I can reuse that function with different objects using these methods."
